@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Casa de 131mts2 en Conjunto Cerrado - Tabio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="target-densitydpi=device-dpi, width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, minimal-ui" />
+<style> @-ms-viewport { width: device-width; } </style>
+<link rel="stylesheet" href="vendor/reset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="multiple-scenes ">
+
+<div id="pano"></div>
+
+<div id="sceneList">
+  <ul class="scenes">
+    
+      <a href="javascript:void(0)" class="scene" data-id="0-entrada-casa">
+        <li class="text">Entrada Casa</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="1-hall-de-entrada">
+        <li class="text">Hall de entrada</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="2-sala---comedor">
+        <li class="text">Sala - Comedor</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="3-cocina">
+        <li class="text">Cocina</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="4-area-lavado">
+        <li class="text">Area lavado</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="5-balcon-habitacion-principal">
+        <li class="text">Balcon Habitacion Principal</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="6-bao-estudio">
+        <li class="text">Baño estudio</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="7-bao-habitacion-principal">
+        <li class="text">Baño Habitacion Principal</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="8-bao-social-habitaciones">
+        <li class="text">Baño social habitaciones</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="9-espacio-mini-estudio">
+        <li class="text">espacio mini estudio</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="10-estudio">
+        <li class="text">Estudio</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="11-habitacion-1">
+        <li class="text">Habitacion 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="12-habitacion-2">
+        <li class="text">Habitacion 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="13-habitacion-principal">
+        <li class="text">Habitacion Principal</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="14-hall-habitaciones-2-piso">
+        <li class="text">Hall habitaciones 2 piso</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="15-vista-escaleras">
+        <li class="text">Vista escaleras</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="16-walking-closet">
+        <li class="text">Walking Closet</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="17-zona-verde-1">
+        <li class="text">Zona verde 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="18-zona-verde-2">
+        <li class="text">Zona verde 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="19-zona-verde-salida">
+        <li class="text">Zona verde salida</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="20-cocina">
+        <li class="text">Cocina</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="21-zona-verde-salida">
+        <li class="text">Zona verde salida</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="22-sala">
+        <li class="text">Sala</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="23-habitacion-principal">
+        <li class="text">Habitacion Principal</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="24-hall-habitaciones-2-piso">
+        <li class="text">Hall habitaciones 2 piso</li>
+      </a>
+    
+  </ul>
+</div>
+
+<div id="titleBar">
+  <h1 class="sceneName"></h1>
+</div>
+
+<a href="javascript:void(0)" id="autorotateToggle">
+  <img class="icon off" src="img/play.png">
+  <img class="icon on" src="img/pause.png">
+</a>
+
+<a href="javascript:void(0)" id="fullscreenToggle">
+  <img class="icon off" src="img/fullscreen.png">
+  <img class="icon on" src="img/windowed.png">
+</a>
+
+<a href="javascript:void(0)" id="sceneListToggle">
+  <img class="icon off" src="img/expand.png">
+  <img class="icon on" src="img/collapse.png">
+</a>
+
+<a href="javascript:void(0)" id="viewUp" class="viewControlButton viewControlButton-1">
+  <img class="icon" src="img/up.png">
+</a>
+<a href="javascript:void(0)" id="viewDown" class="viewControlButton viewControlButton-2">
+  <img class="icon" src="img/down.png">
+</a>
+<a href="javascript:void(0)" id="viewLeft" class="viewControlButton viewControlButton-3">
+  <img class="icon" src="img/left.png">
+</a>
+<a href="javascript:void(0)" id="viewRight" class="viewControlButton viewControlButton-4">
+  <img class="icon" src="img/right.png">
+</a>
+<a href="javascript:void(0)" id="viewIn" class="viewControlButton viewControlButton-5">
+  <img class="icon" src="img/plus.png">
+</a>
+<a href="javascript:void(0)" id="viewOut" class="viewControlButton viewControlButton-6">
+  <img class="icon" src="img/minus.png">
+</a>
+
+<script src="vendor/screenfull.min.js" ></script>
+<script src="vendor/bowser.min.js" ></script>
+<script src="vendor/marzipano.js" ></script>
+
+<script src="data.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>
